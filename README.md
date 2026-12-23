@@ -24,7 +24,7 @@ This package keeps `facetimehd` unloaded at boot so the PCI device sleeps in `D3
 | Model | PCI Address | Omarchy / Kernel | Status |
 |---|---|---|---|
 | **MacBook8,1** (Retina 12", Early 2015) | `0000:02:00.0` | Omarchy `4.6.2` · `7.3.10-6-omarchy` | ✅ Tested & verified |
-| **MacBook9,1** (Retina 12", Early 2016) | `0000:03:00.0` | — | ⏳ Pending verification |
+| **MacBook9,1** (Retina 12", Early 2016) | `0000:03:00.0` | Omarchy `4.6.2` · `7.3.10-5-omarchy` | ✅ Tested & verified |
 
 ## Install
 
@@ -57,7 +57,7 @@ By default, `./install.sh` installs:
   ```sh
   mpv av://v4l2:/dev/video0 --profile=low-latency --untimed
   ```
-  Close any app using `/dev/video0` before toggling the camera back off.
+  Close any app using `/dev/video0` before toggling the camera back off. If Chrome/Chromium was already open before toggling the camera on, restart it (or enable `chrome://flags/#enable-webrtc-pipewire-camera`) so sites like Google Meet detect the newly enabled camera.
 
 ## Moving the Widget
 
