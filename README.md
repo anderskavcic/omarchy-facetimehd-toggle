@@ -19,6 +19,13 @@ This package keeps `facetimehd` unloaded at boot so the PCI device sleeps in `D3
 - **Omarchy 4.6.2+** with `facetimehd` DKMS driver and firmware already installed (Omarchy sets this up automatically on supported MacBooks).
 - User in the `wheel` group (for the passwordless polkit rule limited strictly to the two camera oneshot units).
 
+### Tested Machines
+
+| Model | PCI Address | Omarchy / Kernel | Status |
+|---|---|---|---|
+| **MacBook8,1** (Retina 12", Early 2015) | `0000:02:00.0` | Omarchy `4.6.2` · `7.3.10-6-omarchy` | ✅ Tested & verified |
+| **MacBook9,1** (Retina 12", Early 2016) | `0000:03:00.0` | — | ⏳ Pending verification |
+
 ## Install
 
 ```sh
