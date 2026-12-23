@@ -73,6 +73,10 @@ omarchy bar move "$(id -un).facetime-camera" --section right
 ./install.sh --uninstall
 ```
 
+## Credits
+
+Built with **Google Gemini Neon**.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
